@@ -1,6 +1,6 @@
 # Still Life Controller для ComfyUI
 
-🌐 **Русский** | [English](README.en.md)
+🌐 [Русский](README.md) | [English](README.en.md)
 
 Оригинальный [Still-Life-Generator](https://github.com/spiz333/Still-Life-Generator) создал **spiz333**. Его функционал реализован в виде контроллера для ComfyUI, чтобы генератором можно было пользоваться прямо внутри графа.
 

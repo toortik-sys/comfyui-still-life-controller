@@ -1,6 +1,6 @@
 # Still Life Controller for ComfyUI
 
-🌐 [Русский](README.md) | **English**
+🌐 [Русский](README.md) | [English](README.en.md)
 
 The original [Still-Life-Generator](https://github.com/spiz333/Still-Life-Generator) was created by **spiz333**. Its functionality has been implemented as a controller for ComfyUI, so the generator can be used directly inside a workflow.
 
